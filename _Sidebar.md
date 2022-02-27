@@ -6,20 +6,20 @@
 * [Design & Styling](https://github.com/daniquemois/sturdy-broccoli/wiki/design)
 
 ## Configuration
-* [Version Control](https://github.com/cmda-bt/pt-course-20-21/wiki/git)
-* [Text Editor](https://github.com/cmda-bt/pt-course-20-21/wiki/editor)
-* [Command Line](https://github.com/cmda-bt/pt-course-20-21/wiki/cli)
-* [Coding standards](https://github.com/cmda-bt/pt-course-20-21/wiki/standards)
-* [Linters](https://github.com/cmda-bt/pt-course-20-21/wiki/linters)
-* [Deployment](https://github.com/cmda-bt/pt-course-20-21/wiki/deployment)
+* [Version Control](https://github.com/daniquemois/sturdy-broccoli/wiki/git)
+* [Text Editor](https://github.com/daniquemois/sturdy-broccoli/wiki/editor)
+* [Command Line](https://github.com/daniquemois/sturdy-broccoli/wiki/cli)
+* [Coding standards](https://github.com/daniquemois/sturdy-broccoli/wiki/standards)
+* [Linters](https://github.com/daniquemois/sturdy-broccoli/wiki/linters)
+* [Deployment](https://github.com/daniquemois/sturdy-broccoli/wiki/deployment)
 ## Server-side
-* [Templating engine](https://github.com/cmda-bt/pt-course-20-21/wiki/templating)
-* [Database structure](https://github.com/cmda-bt/pt-course-20-21/wiki/database)
+* [Templating engine](https://github.com/daniquemois/sturdy-broccoli/wiki/templating)
+* [Database structure](https://github.com/daniquemois/sturdy-broccoli/wiki/database)
 ## Client-side
-* [JavaScript concepts](https://github.com/cmda-bt/pt-course-20-21/wiki/javascript)
-* [Component](https://github.com/cmda-bt/pt-course-20-21/wiki/component)
+* [JavaScript concepts](https://github.com/daniquemois/sturdy-broccoli/wiki/javascript)
+* [Component](https://github.com/daniquemois/sturdy-broccoli/wiki/component)
 
 ## Meta 
-* [Feedback](https://github.com/cmda-bt/pt-course-20-21/wiki/feedback)
-* [Progress](https://github.com/cmda-bt/pt-course-20-21/wiki/progress)
-* [Resources](https://github.com/cmda-bt/pt-course-20-21/wiki/resources)
+* [Feedback](https://github.com/daniquemois/sturdy-broccoli/wiki/feedback)
+* [Progress](https://github.com/daniquemois/sturdy-broccoli/wiki/progress)
+* [Resources](https://github.com/daniquemois/sturdy-broccoli/wiki/resources)
