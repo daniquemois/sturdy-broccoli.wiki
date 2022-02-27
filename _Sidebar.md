@@ -1,9 +1,9 @@
 ## Concept
-* [Ideas & Concept](https://github.com/cmda-bt/pt-course-20-21/wiki/concept)
-* [Job Stories](https://github.com/cmda-bt/pt-course-20-21/wiki/story)
-* [Requirements](https://github.com/cmda-bt/pt-course-20-21/wiki/requirements)
-* [Interface](https://github.com/cmda-bt/pt-course-20-21/wiki/interface)
-* [Design & Styling](https://github.com/cmda-bt/pt-course-20-21/wiki/design)
+* [Ideas & Concept](https://github.com/daniquemois/sturdy-broccoli/wiki/concept)
+* [Job Stories](https://github.com/daniquemois/sturdy-broccoli/wiki/story)
+* [Requirements](https://github.com/daniquemois/sturdy-broccoli/wiki/requirements)
+* [Interface](https://github.com/daniquemois/sturdy-broccoli/wiki/interface)
+* [Design & Styling](https://github.com/daniquemois/sturdy-broccoli/wiki/design)
 
 ## Configuration
 * [Version Control](https://github.com/cmda-bt/pt-course-20-21/wiki/git)
