@@ -1,2 +1,2 @@
 # Job Story
-![Job stories](https://user-images.githubusercontent.com/90195015/155949055-941e921c-d30b-4ae8-a36d-633e42ba5055.png)
+<img width="855" alt="Jobstories" src="https://user-images.githubusercontent.com/90195015/155949331-c1760a98-faf8-4af4-aa7c-f0048f479b75.png">
