@@ -1,5 +1,6 @@
 <h1 align="center">Wiki</h1>
 <section align="center">
+<section align="center">
   <img width="25%" src="https://www.wicky.nl/files/categories/image/491921a4-56f6-4a17-9c46-457ea01d3dc9/thumb_packshot-wicky-originals.png">
 </section>
 
@@ -4575,4 +4576,5 @@ Wrap it up, guys.
 
   
 I had virtually no rehearsal for that.</p>
+</section>
 </section>
