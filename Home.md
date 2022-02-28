@@ -4,5 +4,9 @@
 </section>
 
 <section>
-<p>Dit is mijn wiki. Ik hoop dat je ervan geniet xxx.</p>
+<p><a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">Dit is mijn wiki. Ik hoop dat je ervan geniet xxx.</a></p>
+</section>
+
+<section align="center">
+  <img width="10%" src="http://pixelartmaker-data-78746291193.nyc3.digitaloceanspaces.com/image/d33d8c2e404613c.png">
 </section>
