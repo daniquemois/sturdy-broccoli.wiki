@@ -1,5 +1,7 @@
 <h1 align="center">Wiki</h1>
-<img align="center" width="50%" src="https://www.wicky.nl/files/categories/image/491921a4-56f6-4a17-9c46-457ea01d3dc9/thumb_packshot-wicky-originals.png">
+<section align="center">
+  <img width="50%" src="https://www.wicky.nl/files/categories/image/491921a4-56f6-4a17-9c46-457ea01d3dc9/thumb_packshot-wicky-originals.png">
+</section>
 
 This is an example wiki for blok tech. This is **not a template** but more of a blueprint. It will get you up and running quickly with the minimum requirements for your documentation but don't take it _as is_. Add more topics and pages once you get going.
 
