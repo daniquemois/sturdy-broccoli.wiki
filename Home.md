@@ -1,6 +1,5 @@
 <h1 align="center">Wiki</h1>
 <section align="center">
-<section>
 <img src="https://i.postimg.cc/zBMSXdRr/logo.png">
 </section>
 
@@ -9,4 +8,3 @@
 </section>
 
 
-</section>
