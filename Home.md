@@ -4,7 +4,13 @@
 </section>
 
 <section>
-<p><a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">Dit is mijn wiki. Ik hoop dat je ervan geniet xxx.</a></p>
+<h1>Ideas & Concept</h1>
+
+
+<h2>Idea</h2>
+
+<h2>Concept</>
 </section>
+
 
 
