@@ -1,12 +1,107 @@
 <h1 align="center">Logboek</h1>
-<img src="https://i.postimg.cc/zBMSXdRr/logo.png" width="50%" align="center>
+<img src="https://i.postimg.cc/zBMSXdRr/logo.png" width="50%">
 
-#Week 1
-##Project Tech
-###Repository/Readme/License
-##Back End Development
-##Front End Development
+  <section>
+    <ul>
+      <li><a href="#week1">🛫Week 1</a>
+          <ul>
+          <li><a href="#projecttech1">📽Project Tech</a>
+              <ul>
+              <li><a href="#repository">Repository, license and readme</a></li>
+              <li><a href="#terminal">Terminal</a></li>
+              <li><a href="#concept">Concept</a></li>
+              </ul>
+          </li>
+          <li><a href="#backend1">📟Back End Development</a>
+              <ul>
+              <li><a href="#package">Package</a></li>
+              <li><a href="#serve">Serve</a></li>
+              </ul>
+          <li><a href="#frontend1">📱Front End Development</a>
+              <ul>
+              <li><a href="#basics">Basics</a></li>
+              <li><a href="#enhancement">Enhancement</a></li>
+              </ul>
+          </li>
+          </ul>
+      </li>
+      <li><a href="#week2">🛩Week 2</a>
+          <ul>
+          <li><a href="#projecttech2">📽Project Tech</a>
+              <ul>
+              <li><a href="#docs">Docs</a></li>
+              <li><a href="#gitit">Gitit</a></li>
+              <li><a href="#Building">Building</a></li>
+              </ul>
+          </li>
+          <li><a href="#backend2">📟Back End Development</a>
+              <ul>
+              <li><a href="#serve2">Serve</a></li>
+              <li><a href="#templating">Templating</a></li>
+              </ul>
+          </li>
+          <li><a href="#frontend2">📱Front End Development</a>
+              <ul>
+              <li><a href="#api">API's</a></li>
+              </ul>
+          </li>
+          </ul>
+      </li>
+      <li><a href="#week3">🛩Week 3</a>
+          <ul>
+          <li><a href="#projecttech3">📽Project Tech</a>
+              <ul>
+              <li><a href="#local">Local</a></li>
+              <li><a href="#linting">Linting</a></li>
+              <li><a href="#build">Build</a></li>
+              </ul>
+          </li>
+          <li><a href="#backend3">📟Back End Development</a>
+              <ul>
+              <li><a href="#input">Input</a></li>
+              <li><a href="#connect">Connect</a></li>
+              <li><a href="#build">Build</a></li>
+              </ul>
+          </li>
+          <li><a href="#frontend3">📱Front End Development</a>
+              <ul>
+              <li><a href="#goodpractices">Good practices</a></li>
+              </ul>
+          </li>
+          </ul>
+      </li>
+      <li><a href="#week4">🛬Week 4</a>
+          <ul>
+          <li><a href="#projecttech4">📽Project Tech</a>
+              <ul>
+              <li><a href="#refactor">Refactor</a></li>
+              <li><a href="#deploy">Deploy</a></li>
+              </ul>
+          </li>
+          <li><a href="#backend4">📟Back End Development</a>
+              <ul>
+              <li><a href="#storage">Storage</a></li>
+              </ul>
+          </li>
+          <li><a href="#frontend4">📱Front End Development</a></li>
+          </ul>
+      </li>
+  </ul>
+  </section>
 
+<section>
+<h1 id="week1">🛫Week 1</h1>
+<p>Vanaf hier het stukje over week 1</p>
+<h2 id="projecttech1">📽Project Tech</h2>
+
+<h3 id="repository">Repository, license and readme</h3>
+
+<h3 id="repository">Repository, license and readme</h3>
+
+<h3 id="repository">Repository, license and readme</h3>
+
+
+</section>
 
 
 
