@@ -98,7 +98,7 @@
 
 <h3 id="repository">Repository, license and readme</h3>
 <p>We zijn deze week begonnen met blok tech. De eerste stap was dan ook om een repository aan te maken en daar de basics in te zetten. Dit zijn dan onder andere de license en de readme.</p>
-<p> Het mooie aan github is dat ze met hun eigen fancy naampjes komen voor je repository. Dit is volledig random, dus vandaar de waanzinnige naam ✨Sturdy Broccoli✨.
+<p> Het mooie aan github is dat ze met hun eigen fancy naampjes komen voor je repository. Dit is volledig random, dus vandaar de waanzinnige naam ✨Sturdy Broccoli✨. De readme maakt github standaard aan als je dit aangevinkt hebt. Dus dit was voor mij een hele makkelijke stap. Dan heb je ook nog de license. Dit heb ik gedaan door een bestandje aan te maken en hiervoor een template te kiezen. Ik heb gekozen voor een MIT license, dus het is van mij, maar mensen mogen het wel aanpassen of voor zichzelf gebruiken.</p>
 
 <h3 id="terminal">Terminal</h3>
 
