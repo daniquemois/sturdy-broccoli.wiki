@@ -92,14 +92,34 @@
 <section>
 <h1 id="week1">🛫Week 1</h1>
 <p>Vanaf hier het stukje over week 1</p>
+
+<section>
 <h2 id="projecttech1">📽Project Tech</h2>
 
 <h3 id="repository">Repository, license and readme</h3>
+<p>We zijn deze week begonnen met blok tech. De eerste stap was dan ook om een repository aan te maken en daar de basics in te zetten. Dit zijn dan onder andere de license en de readme.</p>
+<p> Het mooie aan github is dat ze met hun eigen fancy naampjes komen voor je repository. Dit is volledig random, dus vandaar de waanzinnige naam ✨Sturdy Broccoli✨.
 
-<h3 id="repository">Repository, license and readme</h3>
+<h3 id="terminal">Terminal</h3>
 
-<h3 id="repository">Repository, license and readme</h3>
+<h3 id="concept">Concept</h3>
+</section>
 
+<section>
+<h2 id="backend1">📟Back End Development</h2>
+
+<h3 id="package">Package</h3>
+
+<h3 id="serve">Serve</h3>
+</section>
+
+<section>
+<h2 id="frontend1">📱Front End Development</h2>
+
+<h3 id="basics">Basics</h3>
+
+<h3 id="enhancement">Enhancement</h3>
+</section>
 
 </section>
 
