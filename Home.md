@@ -142,6 +142,7 @@ git clone <linkje>
 ```
 
 <h3 id="concept">Concept</h3>
+
 <h4>Concept</h4>
 <p>Ik begon met het maken van een woordweb, wat voor matching app zou ik willen maken?</p>
 <img src="https://i.postimg.cc/kXptF71q/woordweb.png" width="50%">
@@ -149,7 +150,7 @@ git clone <linkje>
 <p>Dit project begon ook met het opstellen van Job Stories.</p>
 <img src="https://i.postimg.cc/W4PLQJW8/jobstories.png" width="50%">
 <h4>Requirements</h4>
-<p>Op basis van de job stories kon ik een requirementlist maken. Dit bevat de functies die de app zou moeten of kunnen hebben.</p>
+<p>Op basis van de job stories kon ik een requirement list maken. Dit bevat de functies die de app zou moeten of kunnen hebben.</p>
 <img src="https://i.postimg.cc/252YhSGx/requirements.png" width="50%">
 </section>
 
@@ -157,8 +158,12 @@ git clone <linkje>
 <h2 id="backend1">📟Back End Development</h2>
 
 <h3 id="package">Package</h3>
-<p></p>
+<p>We gaan om dit moment package.json downloaden. Om dit te doen moeten wij het volgende command runnen in de terminal. Hij zal nu een package.json toevoegen en deze kan je dan zelf nog handmatig aanpassen.</p>
 
+```
+npm init
+```
+<p>Nadat je dit geinstalleerd heb kan je vanuit dat bestandje wat dingen aanpassen. Ook doet hij best veel automatisch in dat bestand zetten, dus dat scheelt ook heel veel werk.</p>
 
 <h3 id="serve">Serve</h3>
 </section>
