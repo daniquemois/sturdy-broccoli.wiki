@@ -1,5 +1,5 @@
 <h1 align="center">Logboek</h1>
-
+<p>Mijn volledige documentatie, rechts heb je nog een sidebar hier staat dezelfde inhoud als hieronder, maar je kan er sneller bij!</p>
   <section>
     <ul>
       <li><a href="#week1">🛫Week 1</a>
@@ -101,13 +101,64 @@
 
 <h3 id="terminal">Terminal</h3>
 
+<p>De terminal is voor mij iets heel nieuws. Nadat ik de artikels gelezen had, was het namelijk nog steeds wat vaag voor mij. Ik heb er een beetje mee geoefend, zoals bijvoorbeeld het lokaliseren van mijn project en het clonen van de wiki. Hieronder is wat ik ongeveer heb gedaan:</p>
+
+<p>Lokaliseren van je project</p>
+<p>Zorgen dat je naar je desktop navigeert</p>
+
+```
+cd desktop
+```
+
+<p>Clonen van je project</p>
+
+```
+git clone <linkje>
+```
+
+<p>De benodigde npm packages installeren</p>
+
+```
+npm install
+```
+
+<p>De benodigde npm packages installeren</p>
+
+```
+npm run start
+```
+
+<p>Clonen van project tech wiki</p>
+<p>Even zeker weten dat je in het goede mapje zit!</p>
+
+```
+cd sturdy-broccoli
+```
+
+<p>Project tech wiki clonen</p>
+
+```
+git clone <linkje>
+```
+
 <h3 id="concept">Concept</h3>
+<h4>Concept</h4>
+<p>Ik begon met het maken van een woordweb, wat voor matching app zou ik willen maken?</p>
+<img src="https://i.postimg.cc/kXptF71q/woordweb.png" width="50%">
+<h4>Jobstories</h4>
+<p>Dit project begon ook met het opstellen van Job Stories.</p>
+<img src="https://i.postimg.cc/W4PLQJW8/jobstories.png" width="50%">
+<h4>Requirements</h4>
+<p>Op basis van de job stories kon ik een requirementlist maken. Dit bevat de functies die de app zou moeten of kunnen hebben.</p>
+<img src="https://i.postimg.cc/252YhSGx/requirements.png" width="50%">
 </section>
 
 <section>
 <h2 id="backend1">📟Back End Development</h2>
 
 <h3 id="package">Package</h3>
+<p></p>
+
 
 <h3 id="serve">Serve</h3>
 </section>
