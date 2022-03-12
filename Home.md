@@ -1,5 +1,5 @@
 <h1 align="center">Logboek</h1>
-<p>Mijn volledige documentatie, rechts heb je nog een sidebar hier staat dezelfde inhoud als hieronder, maar je kan er sneller bij!</p>
+<p>Hieronder staat alles wat we in de les hebben moeten doen. Rechts staan de belangrijkste punten, zodat je niet hoeft te zoeken naar specifieke onderdelen.</p>
   <section>
     <ul>
       <li><a href="#week1">🛫Week 1</a>
@@ -182,3 +182,4 @@ npm init
 
 
 
+<p>Als je hier terecht bent gekomen betekent het dat je heel veel hebt gelezen. Stuur je favo insta post van @kidsgettinghurt als bewijs!</p>
