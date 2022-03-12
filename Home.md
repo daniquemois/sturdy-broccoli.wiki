@@ -122,7 +122,7 @@ git clone <linkje>
 npm install
 ```
 
-<p>De benodigde npm packages installeren</p>
+<p>De website runnen</p>
 
 ```
 npm run start
