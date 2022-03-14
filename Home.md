@@ -59,7 +59,6 @@
               <ul>
               <li><a href="#input">Input</a></li>
               <li><a href="#connect">Connect</a></li>
-              <li><a href="#build">Build</a></li>
               </ul>
           </li>
           <li><a href="#frontend3">📱Front End Development</a>
@@ -248,7 +247,22 @@ app.use('/static', express.static(path.join(__dirname, 'public')));
 <p>Ik heb in dit stukje gekozen voor Eslint. Deze had veel goede reviews en was ook gemakkelijk te installeren, meer hierover bij linters in de sidebar.</p>
 
 <h3 id="build">Build</h3>
-<p>Ik heb SASS geinstalleerd, dit was eigenlijk ook vrij makkelijk om te doen. Er waren slechts een paar wijzigingen
+<p>Ik heb SASS geinstalleerd, dit was eigenlijk ook vrij makkelijk om te doen. Er waren slechts een paar wijzigingen die ik moest doen, dit kan je verder lezen in het kopje Deployment.</p>
+</section>
+
+<section>
+<h2 id="backend3">📟Back End Development</h2>
+
+<h3 id="input">Input</h3>
+<p>We beginnen met het downloaden van body-parser dit doen we zo:</p>
+```
+npm install body-parser
+```
+<p>Hierna hoef je alleen nog bodyparser aan je index.js toe te voegen en natuurlijk je feature werkend maken. Dit leg ik verder uit in het stukje database structure.</p>
+
+<h3 id="connect">Connect</h3>
+<p>Op aanraden van Janno heb ik een combi tussen mongoDB en mongoose. De database staat in mongoDB en deze werkt dan doormiddel van mongoose. Als in het invullen van het inloggen enzo.</p>  
+
 
 </section>
 
