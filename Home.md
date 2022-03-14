@@ -172,14 +172,89 @@ npm init
 <h2 id="frontend1">📱Front End Development</h2>
 
 <h3 id="basics">Basics</h3>
+<p>Dit was eigenlijk een beetje een refreshment van vorig jaar, maar ook heel wat nieuws met ES6. We kregen wat opdrachtjes waarin we dit konden oefenen. Dit deden we op codepen.
 
 <h3 id="enhancement">Enhancement</h3>
+<p>We hebben tijdens dit deel van de les onderzoek gedaan naar progressive enhancement. Ik kwam terecht op de website van tesla. Zonder javascript is deze website namelijk ook te bezoeken en hij werkt enigszins. Zodra je de website opent, zie je gelijk allemaal mooie en veel te dure auto's. Zodra je javascript uitzet, merk je dat de navigatiebar niet meer werkt. Je ziet alleen nog de autos en de autoscroll functie verdwijnt. Toch blijven de foto's in beeld, dus kan je nog prima navigeren.</p>
+<a href="https://www.tesla.com/nl_nl">Tesla Website</a>
+</section>
+</section>
+
+<section>
+<h1 id="week2">🛩Week 2</h1>
+<p>Vanaf hier het stukje over week 2</p>
+
+<section>
+<h2 id="projecttech2">📽Project Tech</h2>
+
+<h3 id="docs">Docs</h3>
+<p>Dit project word vastgelegd in de wiki, maar voor de bezoekers op je repository is het van belang dat daar de belangrijkste informatie staat. Ik heb een inhoudsopgave gemaakt van de meest belangrijke onderdelen van dit project. </p>
+<ul>
+     <li>🦹🏽‍♀️Voorwoord</li>
+     <li>📜Inleiding</li>
+     <li>✨Doel & algemene informatie</li>
+     <li>⚙️Installatie</li>
+     <li>💶Contributie</li>
+     <li>👮🏽‍♀️Gedragsregels</li>
+     <li>📎Bronnen</li>
+</ul>
+
+<h3 id="gitit">Gitit</h3>
+<p>Dit onderdeel heb ik heel eerlijk gezegd weinig toegepast. Als ik commit dan gebruik ik op dat moment messages die voor mijzelf duidelijk zijn. Zodra we bezig gaan met de teamopdrachten, dan moet ik mijzelf hierin dus wel verbeteren.</p>
+
+<h3 id="building">Building</h3>
+<p>In de sidebar kan je mijn designs zien. Deze week ben ik begonnen met het bouwen van al deze schermen. Als je hier uitgebreider naar zou willen kijken, navigeer dan naar de sidebar.</p>
+
+</section>
+
+<section>
+<h2 id="backend2">📟Back End Development</h2>
+
+<h3 id="serve2">Serve</h3>
+<p>Mijn mapje heet public, maar om de route goed te laten verlopen, moet ik deze ergens veranderen naar static. Dit doe ik in mijn index.js. Hieronder kan je zien hoe ik dit heb gedaan.
+
+```
+const path = require('path');
+app.use('/static', express.static(path.join(__dirname, 'public')));
+```
+
+<h3 id="templating">Templating</h3>
+<p>We kregen via de lesstof een paar templating engines aangeboden waaronder pug. Pug vond ik heel erg vaag, het werd mij niet echt duidelijk wat het precies deed en wat ik der zelf mee moest doen. De syntax is anders waardoor het dus gelijk heel verwarrend is.</p>
+<p>Een andere was ejs. Deze was opzich ook wel fijn en ik kwam dan ook weinig nadelen tegen, maar omdat ik mijn uiteindelijk keuze gewoon fijner vond is het deze niet geworden.</p>
+<p>Handlebars was mijn uiteindelijke favoriet. Bij deze templating engine kan ik gewoon 1 header maken en die overal op toepassen zonder overal die code te copy pasten en dan vervolgens een mental breakdown te krijgen, als je 1 kleine aanpassing maakt. Nu kan ik het in 1 document aanpassen en past hij dit overal op toe.</p>
+</section>
+
+<section>
+<h2 id="frontend2">📱Front End Development</h2>
+
+<h3 id="api">API's</h3>
+<p>Ik heb meer research gedaan naar progressive enhancements. Soms kwam ik ook perongeluk progressive enhancement tegen. Als jij ergens inlogt en je wachtwoord verkeerd invult kleurt hij bijvoorbeeld een andere kleur of krijg je een foutmelding. Deze wil ik ook toevoegen aan mijn feature. Dit zal niet werken zodra de javascript uitstaat, maar je kan dan nog wel inloggen!</p>
+<p>API's</p>
+</section>
+</section>
+
+<section>
+<h1 id="week3">🛩Week 3</h1>
+<p>Vanaf hier het stukje over week 3</p>
+
+<section>
+<h2 id="projecttech3">📽Project Tech</h2>
+
+<h3 id="local">Local</h3>
+<p>Ik heb al aardig wat hulpmiddelen gedownload voordat ik aan blok tech begon. Ik had sowieso namelijk de "Go live" al. Met deze installatie kan ik terwijl ik code aanpas, live gaan via bijvoorbeeld chrome. Zo maak ik minder snel foutjes, omdat ik zie wat er gebeurd.</p>
+<p>Voor dit project heb ik verschillende andere dingen toegevoegd, deze kan je zien bij het kopje text editor in de sidebar</p>
+
+<h3 id="linting">Linting</h3>
+<p>Ik heb in dit stukje gekozen voor Eslint. Deze had veel goede reviews en was ook gemakkelijk te installeren, meer hierover bij linters in de sidebar.</p>
+
+<h3 id="build">Build</h3>
+<p>Ik heb SASS geinstalleerd, dit was eigenlijk ook vrij makkelijk om te doen. Er waren slechts een paar wijzigingen
+
 </section>
 
 </section>
 
 
-
-
-
-<p>Als je hier terecht bent gekomen betekent het dat je heel veel hebt gelezen. Stuur je favo insta post van @kidsgettinghurt als bewijs!</p>
+<section>
+<h3>🚨Als je hier terecht bent gekomen betekent het dat je heel veel hebt gelezen. Stuur je favo insta post van @kidsgettinghurt als bewijs!🚨</h3>
+</section>
