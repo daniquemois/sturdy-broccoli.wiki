@@ -20,6 +20,5 @@
 * [JavaScript concepts](https://github.com/daniquemois/sturdy-broccoli/wiki/javascript)
 
 ## Meta 
-* [Feedback](https://github.com/daniquemois/sturdy-broccoli/wiki/feedback)
 * [Progress](https://github.com/daniquemois/sturdy-broccoli/wiki/progress)
 * [Resources](https://github.com/daniquemois/sturdy-broccoli/wiki/resources)
