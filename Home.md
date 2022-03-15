@@ -72,7 +72,6 @@
           <ul>
           <li><a href="#projecttech4">📽Project Tech</a>
               <ul>
-              <li><a href="#refactor">Refactor</a></li>
               <li><a href="#deploy">Deploy</a></li>
               </ul>
           </li>
@@ -262,12 +261,41 @@ npm install body-parser
 
 <h3 id="connect">Connect</h3>
 <p>Op aanraden van Janno heb ik een combi tussen mongoDB en mongoose. De database staat in mongoDB en deze werkt dan doormiddel van mongoose. Als in het invullen van het inloggen enzo.</p>  
+</section>
 
+<section>
+<h2 id="frontend3">📱Frond End Development</h2>
 
+<h3 id="input">Input</h3>
+<p>Ik heb deze week vooral meer gewerkt aan mijn code en aan mijn progressive enhancement. Weinig veranderingen.</p>
 </section>
 
 </section>
 
+<section>
+<h1 id="week4">🛬Week 4</h1>
+<p>Vanaf hier het stukje over week 4</p>
+
+<section>
+<h2 id="projecttech4">📽Project Tech</h2>
+<h3 id="deploy">Deploy</h3>
+<p>Ik probeerde dit eerst met Netlify, alleen deze werkte niet als je node.js gebruikt. Hierna ben ik overgestapt op Heroku, deze werkte een stuk beter en lukte dan ook.
+</section>
+
+<section>
+<h2 id="backend4">📟Back End Development</h2>
+
+<h3 id="storage">Storage</h3>
+<p>Voor de storage heb ik een combi tussen mongoose en mongoDB gebruikt. Door middel van deze 2 vond ik het namelijk makkelijk werken om de gegevens op te slaan in de database en nog te kunnen wijzigen.
+
+</section>
+
+<section>
+<h2 id="frontend4">📱Frond End Development</h2>
+<p>Eigenlijk alleen maar verder gewerkt aan de feature</p>
+</section>
+
+</section>
 
 <section>
 <h3>🚨Als je hier terecht bent gekomen betekent het dat je heel veel hebt gelezen. Stuur je favo insta post van @kidsgettinghurt als bewijs!🚨</h3>
