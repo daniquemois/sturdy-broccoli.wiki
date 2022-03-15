@@ -18,7 +18,6 @@
 * [Database structure](https://github.com/daniquemois/sturdy-broccoli/wiki/database)
 ## Client-side
 * [JavaScript concepts](https://github.com/daniquemois/sturdy-broccoli/wiki/javascript)
-* [Component](https://github.com/daniquemois/sturdy-broccoli/wiki/component)
 
 ## Meta 
 * [Feedback](https://github.com/daniquemois/sturdy-broccoli/wiki/feedback)
