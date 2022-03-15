@@ -1,1 +1,2 @@
 # Command Line
+De terminal staat standaard al op MacOS geinstalleerd dus hier heb ik eigenlijk niks voor hoeven te doen. Wel had ik echt heel veel problemen in het begin want na het installeren van bijvoorbeeld node gaf hij aan dat hij er niet meer was. Janno heeft dit toen voor mij opgelost, volgens mij was het een global probleem?
