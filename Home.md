@@ -1,5 +1,6 @@
 <h1 align="center">Logboek</h1>
 <p>Hieronder staat alles wat we in de les hebben moeten doen. Rechts staan de belangrijkste punten, zodat je niet hoeft te zoeken naar specifieke onderdelen.</p>
+<p>🚨DISCLAIMER: De app is ideaal te gebruiken op Iphone XR formaat🚨</p>
   <section>
     <ul>
       <li><a href="#week1">🛫Week 1</a>
