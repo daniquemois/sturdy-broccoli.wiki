@@ -1,5 +1,5 @@
 # Templating
-Er werden 3 engine programma's aangeraden door docenten dit waren pug en handlebars. Ik heb mij in beide verdiept:
+Er werden 2 engine programma's aangeraden door docenten dit waren pug en handlebars. Ik heb mij in beide verdiept:
 
 ## Pug
 Het installeren gaat makkelijk, maar de werking vind ik nog wat vaag. Het was gelijk anders dan wat ik gewend ben, dus ik was er eigenlijk vrij snel klaar mee. Handlebars lijkt gewoon nog heel erg op wat ik gewend ben en ik ben niet zo een fan van veranderingen.
