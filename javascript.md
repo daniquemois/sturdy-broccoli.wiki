@@ -6,7 +6,7 @@ Ik ga voor mijn matching app ervoor zorgen dat je je naam en email aan kan passe
 
 Voor de progressive enhancement heb ik er voor gekozen om een warning te geven als je de velden niet invult. Als je javascript uitzet kan je dan alsnog inloggen. Ik heb dit in css zo gestyled dat de borders rood worden en dat daaronder nog een bericht komt met dat je niks hebt ingevuld! 
 
-De reden dat we progressive enhancement gebruiken is simpel. Je wilt namelijk dat de app altijd werkt, maar ook dat de gebruikers experience goed is. De gebruiker snapt in mijn geval dat zonder de rode lijnen etc, je niet kan inloggen als je niks invult. Maar de rode lijnen ondersteunen de gebruiker wel, voor als ze het echt niet snappen. 
+De reden dat we progressive enhancement gebruiken is simpel. Je wilt namelijk dat de app altijd werkt, maar ook dat de gebruikers experience goed is. De gebruiker snapt in mijn geval dat zonder de rode lijnen etc, je niet kan inloggen als je niks invult. Maar de rode lijnen dienen als visuele feedback voor de gebruiker.
 
 <img src="https://cdn.shopify.com/s/files/1/0533/2089/files/partners_blog_progressive_enhancement_hero_e1db29d2-6a0e-4df9-8ed9-5888d27940e0.gif?v=1487161323" width="100%">
 
@@ -17,11 +17,11 @@ Ik heb dit dus zelf toegepast door rode lijnen en een label die verschijnt. Dit 
 <img src="https://i.postimg.cc/s2kdzTsC/image.png" width="25%">
 
 ## API
-De DOM is een web API. Ik heb dit gemaakt door een google spreadsheet te maken en daarin dus alle tijdzones te typen. Het is belangrijk om deze kopjes te geven aan de bovenkant, anders gaat het niet werken. 
+Een API (Application Programming Interface)is een software interface die het mogelijk maakt dat 2 verschillende programma's met elkaar kunnen communiceren(_23/10/2019, Lisanne Schoemaker, Salesforce_). 
 
 <img src="https://i.postimg.cc/N0Cd1F5s/image.png" width="50%">
 
-
+Dit stukje code zorgt ervoor dat 
 ```js
 const CONFIG = {
 	spreadsheetId: '1F3DBuLeR1-vDdglypceSc6ci6vNgcQ15R2Y33Q0kXuo',
@@ -29,3 +29,5 @@ const CONFIG = {
 }
 ```
 
+## Bronnen
+https://www.salesforce.com/nl/blog/2019/10/wat-is-een-api.html
