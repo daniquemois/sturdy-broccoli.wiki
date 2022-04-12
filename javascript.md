@@ -12,6 +12,26 @@ Ik heb dit dus zelf toegepast door rode lijnen en een label die verschijnt. Dit 
 
 <img src="https://i.postimg.cc/s2kdzTsC/image.png" width="25%">
 
+De js code hiervoor is vrij eenvoudig. De functie checkt of de inputs ingevuld zijn en als dit niet het geval is oftewel input is 0. Dan voegt hij de class errorlabel toe aan het lege label en krijg je dus de error. En als de input wel een waarde heeft dan submit hij de form gewoon en is er niks aan de hand.
+```js
+const form = document.querySelector("form");
+
+form.addEventListener("submit", (event) => {
+	event.preventDefault();
+	const inputs = event.target.querySelectorAll("input");
+	const errorLabel = event.target.querySelector("label#error");
+	if (!inputs[0].value || !inputs[1].value) {
+        errorLabel.classList.add("errorLabel");
+		errorLabel.innerHTML = "<span>Error:</span> Vul wat in!";
+		inputs.forEach(element => {
+			element.classList.add("fouteInput");
+		});
+	} else {
+		event.target.submit();
+	}
+});
+```
+
 ## API
 Een API (Application Programming Interface)is een software interface die het mogelijk maakt dat 2 verschillende programma's met elkaar kunnen communiceren(_23/10/2019, Lisanne Schoemaker, Salesforce_). Er zijn heel veel verschillende API's je kan bijvoorbeeld een google maps API in je website stoppen, dit gaat in principe net zo makkelijk, maar Google vraagt geld voor de API's die zij aanbieden. API's kunnen ook simpeler. Bijvoorbeeld een Google spreadsheet, deze kun je wel gratis toepassen in je apps. 
 
