@@ -10,7 +10,11 @@ De reden dat we progressive enhancement gebruiken is simpel. Je wilt namelijk da
 
 <img src="https://cdn.shopify.com/s/files/1/0533/2089/files/partners_blog_progressive_enhancement_hero_e1db29d2-6a0e-4df9-8ed9-5888d27940e0.gif?v=1487161323" width="100%">
 
-Ik heb dit dus zelf toegepast door rode lijnen en een label die verschijnt. Dit komt dus niet in beeld bij javascript. Als we de metafoor hierboven erbij pakken: Je kan met de cake nog steeds je verjaardag vieren, maar met de kaarsjes etc is het een veel beter product. 
+Ik heb dit dus zelf toegepast door rode lijnen en een label die verschijnt. Dit komt dus in beeld bij javascript. Als we de metafoor hierboven erbij pakken: Je kan met de cake nog steeds je verjaardag vieren, maar met de kaarsjes etc is het een veel beter product. Hieronder is dus met javascript aan en daaronder is zonder javascript.
+
+<img src="https://i.postimg.cc/N0CrQmr8/image.png" width="25%">
+
+<img src="https://i.postimg.cc/s2kdzTsC/image.png" width="25%">
 
 ## API
 De DOM is een web API. Ik heb dit gemaakt door een google spreadsheet te maken en daarin dus alle tijdzones te typen. Het is belangrijk om deze kopjes te geven aan de bovenkant, anders gaat het niet werken. 
