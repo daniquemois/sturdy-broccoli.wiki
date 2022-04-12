@@ -21,11 +21,16 @@ Een API (Application Programming Interface)is een software interface die het mog
 
 <img src="https://i.postimg.cc/N0Cd1F5s/image.png" width="50%">
 
-Dit stukje code zorgt ervoor dat 
+Dit stukje code zorgt ervoor dat de spreadsheet word opgehaald. Ik heb dit stukje op gebroken, zodat ik makkelijk ook een andere spreadsheet erin zou kunnen zetten. In principe kan het ook gewoon zonder de const. Dan moet je gewoon bij de await fetch de spreadsheet link erin zetten. 
 ```js
 const CONFIG = {
 	spreadsheetId: '1F3DBuLeR1-vDdglypceSc6ci6vNgcQ15R2Y33Q0kXuo',
 	spreadsheetName: 'Blad1'
+}
+
+async function getData() {
+	let res = await fetch(`https://opensheet.elk.sh/${CONFIG.spreadsheetId}/${CONFIG.spreadsheetName}`)
+	return await res.json();
 }
 ```
 
