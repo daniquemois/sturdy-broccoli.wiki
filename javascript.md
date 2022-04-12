@@ -72,4 +72,4 @@ if(document.querySelector('main')) {
 ```
 
 ## Bronnen
-https://www.salesforce.com/nl/blog/2019/10/wat-is-een-api.html
+https://www.salesforce.com/nl/blog/2019/10/wat-is-een-api.html, Lisanne Schoemaker, 23-20-2019.
