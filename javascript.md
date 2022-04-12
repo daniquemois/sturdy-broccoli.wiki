@@ -1,4 +1,4 @@
-# Component
+## Component
 
 Ik ga voor mijn matching app ervoor zorgen dat je je naam en email aan kan passen. Eerst wilde ik ook het wachtwoord, maar dit vond ik nog erg complex, dus ik hield het hierbij. Ook gaan wachtwoorden aanpassen meestal ook niet via de app zelf maar zit daar nog een hele authenticatie achter via een mailtje die je krijgt etc.
 
