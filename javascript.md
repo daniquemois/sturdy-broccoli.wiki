@@ -34,7 +34,7 @@ async function getData() {
 }
 ```
 
-Dan heb je ook nog het in elkaar zetten van de tabel. Dit is een stukje html en een stukje javascript.
+Dan heb je ook nog het in elkaar zetten van de tabel. Dit is een stukje html en een stukje javascript. Ik heb een gekozen om een article als container te doen. Dit alles staat sowieso in de main. Continent, land en tijdzone zijn kinderen van de container aka het article. En de main is dan weer de parent van het article. Zoals in de html geschreven staat.
 ```js
 function gegevensOphalen(data) {
 	let main = document.querySelector('main');
