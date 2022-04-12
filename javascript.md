@@ -15,7 +15,7 @@ Ik heb dit dus zelf toegepast door rode lijnen en een label die verschijnt. Dit 
 ## API
 Een API (Application Programming Interface)is een software interface die het mogelijk maakt dat 2 verschillende programma's met elkaar kunnen communiceren(_23/10/2019, Lisanne Schoemaker, Salesforce_). Er zijn heel veel verschillende API's je kan bijvoorbeeld een google maps API in je website stoppen, dit gaat in principe net zo makkelijk, maar Google vraagt geld voor de API's die zij aanbieden. API's kunnen ook simpeler. Bijvoorbeeld een Google spreadsheet, deze kun je wel gratis toepassen in je apps. 
 
-<img src="https://i.postimg.cc/N0Cd1F5s/image.png" width="50%">
+<img src="https://i.postimg.cc/N0Cd1F5s/image.png" width="75%">
 
 Dit stukje code zorgt ervoor dat de spreadsheet word opgehaald. Ik heb dit stukje op gebroken, zodat ik makkelijk ook een andere spreadsheet erin zou kunnen zetten. In principe kan het ook gewoon zonder de const. Dan moet je gewoon bij de await fetch de spreadsheet link erin zetten. 
 ```js
