@@ -34,5 +34,46 @@ async function getData() {
 }
 ```
 
+Dan heb je ook nog het in elkaar zetten van de tabel. Dit is een stukje html en een stukje javascript.
+```js
+function gegevensOphalen(data) {
+	let main = document.querySelector('main');
+	
+	console.log(data);
+	// we willen dat de data verschillende items bevat
+	data.forEach(item => {
+		// de let zorgt ervoor dat het element aangemaakt word
+		let container = document.createElement('article');
+		
+		let continent = document.createElement('h2');
+		continent.textContent = item['Continent'];
+		
+		let land = document.createElement('h3');
+		land.textContent = item['Land'];
+		
+		let tijdzone = document.createElement('p');
+		tijdzone.textContent = item['Tijdzone'];
+		
+		container.appendChild(continent);
+		container.appendChild(land);
+		container.appendChild(tijdzone);
+
+		main.appendChild(container);
+	})
+
+}
+```
+
+En dan nog het allerlaatste stukje code. Dit roept de getData functie op, die dus de info uit de spreadsheet haalt, en deze informatie neemt hij vervolgens mee naar de gegevens ophalen functie. En dit laat dan alles in de app zien.
+
+```js
+if(document.querySelector('main')) {
+	getData()
+	.then(data => {	
+        gegevensOphalen(data);
+	})
+}
+```
+
 ## Bronnen
 https://www.salesforce.com/nl/blog/2019/10/wat-is-een-api.html
