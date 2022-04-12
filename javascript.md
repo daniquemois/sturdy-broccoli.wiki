@@ -3,4 +3,23 @@
 Ik ga voor mijn matching app ervoor zorgen dat je je naam en email aan kan passen. Eerst wilde ik ook het wachtwoord, maar dit vond ik nog erg complex, dus ik hield het hierbij. Ook gaan wachtwoorden aanpassen meestal ook niet via de app zelf maar zit daar nog een hele authenticatie achter via een mailtje die je krijgt etc.
 
 ## Progressive enhancement 
-Voor de progressive enhancement heb ik er voor gekozen om een warning te geven als je de velden niet invult. Als je javascript uitzet kan je dan alsnog inloggen. Ik heb dit in css zo gestyled dat de borders rood worden en dat daaronder nog een bericht komt met dat je niks hebt ingevuld!
+
+<img src="https://i.postimg.cc/N0CrQmr8/image.png" width="25%">
+
+Voor de progressive enhancement heb ik er voor gekozen om een warning te geven als je de velden niet invult. Als je javascript uitzet kan je dan alsnog inloggen. Ik heb dit in css zo gestyled dat de borders rood worden en dat daaronder nog een bericht komt met dat je niks hebt ingevuld! 
+
+De reden dat we progressive enhancement gebruiken is simpel. Je wilt namelijk dat de app altijd werkt, maar ook dat de gebruikers experience goed is. De gebruiker snapt in mijn geval dat zonder de rode lijnen etc, je niet kan inloggen als je niks invult. Maar de rode lijnen ondersteunen de gebruiker wel, voor als ze het echt niet snappen. 
+
+## API
+De DOM is een web API. Ik heb dit gemaakt door een google spreadsheet te maken en daarin dus alle tijdzones te typen. Het is belangrijk om deze kopjes te geven aan de bovenkant, anders gaat het niet werken. 
+
+<img src="https://i.postimg.cc/N0Cd1F5s/image.png" width="50%">
+
+
+``
+const CONFIG = {
+	spreadsheetId: '1F3DBuLeR1-vDdglypceSc6ci6vNgcQ15R2Y33Q0kXuo',
+	spreadsheetName: 'Blad1'
+}
+``
+
