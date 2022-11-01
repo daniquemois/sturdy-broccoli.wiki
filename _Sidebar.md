@@ -1,5 +1,5 @@
 ## Concept
-* [Ideas & Concept](https://github.com/daniquemois/sturdy-broccoli/wiki/concept)
+* [Concept](https://github.com/daniquemois/sturdy-broccoli/wiki/concept)
 * [Job Stories](https://github.com/daniquemois/sturdy-broccoli/wiki/story)
 * [Requirements](https://github.com/daniquemois/sturdy-broccoli/wiki/requirements)
 * [Interface](https://github.com/daniquemois/sturdy-broccoli/wiki/interface)
